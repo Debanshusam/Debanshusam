@@ -6,7 +6,7 @@ Hi there 👋 I'm Debanshu Samantaray, a DevOps Manager by profession and Engine
 
 # Professional Journey
 
-My entire career have been resolving around Production Support ,DevOps ,SRE . 
+My entire career have been resolving around Platfrom Engineering, DevOps ,SRE . Developing various CLI and API based tooling.
 
 # Personal Interests
 
