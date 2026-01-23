@@ -2,7 +2,7 @@
 
 Hi there 👋 I'm Debanshu Samantaray, a DevOps Manager by profession and Engineer at Heart.
 
-[![Debanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=debasnhusam)](https://github.com/anuraghazra/github-readme-stats)
+[![Debanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=debanshusam)(https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=transparent)]
 
 # Professional Journey
 
