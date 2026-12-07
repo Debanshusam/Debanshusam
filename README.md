@@ -1,21 +1,46 @@
-# ABOUT ME 
+# Hi there, I'm Debanshu Samantaray 👋
 
-Hi there 👋 I'm Debanshu Samantaray, a DevOps Manager by profession and Engineer at Heart.
+**Software Engineering Enthusiast | Platform Engineering & Tooling**
 
-[![Debanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=debanshusam)(https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=transparent)]
+I love building reliable systems, automating away friction, and crafting **CLI and API-based tooling** that makes developers' lives easier.
 
-# Professional Journey
+---
 
-My entire career have been resolving around Platfrom Engineering, DevOps ,SRE . Developing various CLI and API based tooling.
+### 🚀 What I Do & Explore
 
-# Personal Interests
+- **Platform Engineering & Tooling:** Designing internal developer platforms, automating workflows, and building resilient infrastructure.
+- **AI & Agentic Systems:** Diving into agentic frameworks and their internals—orchestration loops, state/memory management, tool-calling protocols, and production reliability.
+- **Software Engineering:** Writing clean, maintainable code and exploring modern architectures across backend and frontend systems.
+- **Doctoral Research (DBA):** Investigating how engineering tooling, developer experience, and modern practices drive measurable organizational growth.
+- **Cloud Native & Open Source:** Continuously learning Cloud Native technologies and contributing back to the open-source community.
 
-### Research - 
-  An Doctoral Researcher Student (DBA) ,my curosity lies around gauging,understanding different DevOps tools and it's role in organisation's overall growth.
+---
 
-### Cloud/Code/Opensource/Contributor - 
-  I am also passionate about Coding ,learning new Cloud Native Tech and contributing back to Opensource in any form possible.
+### 🛠️ Tech & Tools I Enjoy
 
+`Go` • `Python` • `Docker` • `Kubernetes` • `REST / gRPC` • `LangGraph` • `MCP`
+
+---
+
+### 📌 A Little More About Me
+
+- 🔭 **Currently working on:** Building developer-focused CLI tools and scalable backend services
+- 🌱 **Currently learning:** Agentic AI architectures, framework internals, and advanced system design
+- 👯 **Looking to collaborate on:** Open-source platform tooling, AI developer tools, and developer experience projects
+- 💬 **Ask me about:** Platform Engineering, Agentic Frameworks, CLI/API design, or my DBA research
+- ⚡ **Fun fact:** I believe most repetitive tasks are just a script—or an agent—waiting to be written
+
+---
+
+### 📊 GitHub Stats
+
+[![Debanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=debanshusam&show_icons=true&theme=transparent)](https://github.com/debanshusam)
+
+---
+
+### 📫 Let's Connect
+
+🔗 [LinkedIn](https://www.linkedin.com/in/debanshu-samantaray/) • [Email](mailto:debanshusamantaray@gmail.com) *(update with your links)*
 <!--
 **Debanshusam/Debanshusam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
