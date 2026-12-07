@@ -32,15 +32,11 @@ I love building reliable systems, automating away friction, and crafting **CLI a
 
 ---
 
-### 📊 GitHub Stats
-
-[![Debanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=debanshusam&show_icons=true&theme=transparent)](https://github.com/debanshusam)
-
----
-
 ### 📫 Let's Connect
 
-🔗 [LinkedIn](https://www.linkedin.com/in/debanshu-samantaray/) • [Email](mailto:debanshusamantaray@gmail.com) *(update with your links)*
+🔗 [LinkedIn](https://www.linkedin.com/in/debanshu-samantaray/) • [Email](mailto:debanshusamantaray@gmail.com)
+
+---
 <!--
 **Debanshusam/Debanshusam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
